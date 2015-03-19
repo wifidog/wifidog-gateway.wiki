@@ -2,11 +2,11 @@ Welcome to the wifidog-gateway wiki!
 
 ##how to use github tag as openwrt package source
 
-see openwrt/packages#1051
+see https://github.com/openwrt/packages/issues/1051
 
 github tag can auto create a download link for anonymous users. like: https://github.com/wifidog/wifidog-gateway/archive/1.2.0.tar.gz
 
-openwrt will auto download it and save it to `openwrt_sdk/dl/1.2.0.tar.gz`, if another package's version is 1.2.0 too, it will conflicted.
+when you using "make package/net/wifidog/compile" to compile the package, openwrt sdk will auto download it and save it to `openwrt_sdk/dl/1.2.0.tar.gz`, if another package's version is 1.2.0 too, it will conflicted.
 
 So we need download the tag, it will be saved as `wifidog-gateway-1.2.0.tar.gz` in your computer. Then upload it at the release page(click "Draft a new release" at https://github.com/wifidog/wifidog-gateway/releases).
 
