@@ -18,13 +18,14 @@ if you want compile result is `wifidog_20150318-1.2.0_ralink.ipk`, the `Makefile
 
     PKG_NAME:=wifidog
     PKG_VERSION:=20150318
-    PKG_RELEASE:=1.2.0
+    PKG_RELEASE:=$(PKG_SOURCE_VERSION)
 
     PKG_MD5SUM:=c1c5de15279d0224b6ea1ed72d416a93
     PKG_SOURCE:=$(PKG_NAME)-gateway-$(PKG_RELEASE).tar.gz
-    PKG_SOURCE_URL:=https://github.com/wifidog/wifidog-gateway/releases/download/$(PKG_RELEASE)/
+    PKG_SOURCE_URL:=https://github.com/wifidog/wifidog-gateway/releases/download/$(PKG_SOURCE_VERSION)/
+    PKG_SOURCE_VERSION:=1.2.0
 
-    PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-gateway-$(PKG_RELEASE)
+    PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-gateway-$(PKG_SOURCE_VERSION)
 
     PKG_FIXUP:=autoreconf
     PKG_INSTALL:=1
@@ -36,14 +37,15 @@ if you want compile result is `wifidog_1.2.0-1_ralink.ipk`, the `Makefile` of op
     include $(TOPDIR)/rules.mk
 
     PKG_NAME:=wifidog
-    PKG_VERSION:=1.2.0
+    PKG_VERSION:=$(PKG_SOURCE_VERSION)
     PKG_RELEASE:=1
 
     PKG_MD5SUM:=c1c5de15279d0224b6ea1ed72d416a93
     PKG_SOURCE:=$(PKG_NAME)-gateway-$(PKG_RELEASE).tar.gz
-    PKG_SOURCE_URL:=https://github.com/wifidog/wifidog-gateway/releases/download/$(PKG_VERSION)/
+    PKG_SOURCE_URL:=https://github.com/wifidog/wifidog-gateway/releases/download/$(PKG_SOURCE_VERSION)/
+    PKG_SOURCE_VERSION:=1.2.0
 
-    PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-gateway-$(PKG_VERSION)
+    PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-gateway-$(PKG_SOURCE_VERSION)
 
     PKG_FIXUP:=autoreconf
     PKG_INSTALL:=1
