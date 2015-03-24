@@ -1,6 +1,6 @@
 Welcome to the wifidog-gateway wiki!
 
-##how to use github tag as openwrt package source
+##How to use github tag as openwrt package source
 
 see https://github.com/openwrt/packages/issues/1051
 
