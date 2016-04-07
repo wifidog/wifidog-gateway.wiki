@@ -1,8 +1,8 @@
 Welcome to the wifidog-gateway wiki!
 
-##How to use github tag as openwrt package source
+## How to use github tag as openwrt package source
 
-see https://github.com/openwrt/packages/issues/1051
+### see https://github.com/openwrt/packages/issues/1051
 
 github tag can auto create a download link for anonymous users. like: https://github.com/wifidog/wifidog-gateway/archive/1.2.0.tar.gz
 
